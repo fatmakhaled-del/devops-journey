@@ -1,0 +1,5 @@
+# Ignore generated monitoring reports.
+reports/*.log
+
+# Keep the reports directory in Git.
+!reports/.gitkeep
